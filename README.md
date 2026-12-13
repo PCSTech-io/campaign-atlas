@@ -10,7 +10,7 @@ This repository holds only the built module. Foundry installs and updates it fro
 2. Paste this manifest URL and click **Install**:
 
    ```
-   https://github.com/casegib/campaign-atlas/releases/latest/download/module.json
+   https://github.com/PCSTech-io/campaign-atlas/releases/latest/download/module.json
    ```
 
 3. Enable **Campaign Atlas** in your world.

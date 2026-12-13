@@ -248,6 +248,7 @@
       "Close": "Close"
     },
     "Dossier": {
+      "MadeOnReveal": "A system’s dossier is made when the system is revealed to players. Opening it in the Atlas window.",
       "NotAvailableYet": "No dossier available for that system yet.",
       "NotViewingAtlasScene": "Not viewing an atlas scene."
     },

@@ -462,6 +462,36 @@
         "MadeOnReveal": "A hidden mission’s journal is made when the mission is revealed to players."
       }
     },
+    "Handouts": {
+      "Journal": {
+        "Compendium": "Compendium",
+        "Handouts": "Handouts",
+        "Uncategorised": "Uncategorised"
+      },
+      "Panel": {
+        "Title": "Handouts & Compendium",
+        "Lede": "Only what every player can see on the web is in Foundry. Hide, delete or send something to chosen players in the Campaign Manager and it leaves Foundry.",
+        "Sync": "Sync now",
+        "Show": "Show players",
+        "Open": "Open",
+        "Images": "Images",
+        "Compendium": "Compendium",
+        "NoImages": "No images are shown to every player yet.",
+        "NoEntries": "No compendium entries are revealed to every player yet.",
+        "WebOnly": "Web only",
+        "WebOnlyReason": "Sent to chosen players. Foundry has no private place for a handout (everything in a world reaches every player), so these stay in the Campaign Manager: show them from there.",
+        "WebOnlyLoading": "Checking the Campaign Manager…",
+        "WebOnlyError": "Could not read them from the Campaign Manager: {message}",
+        "WebOnlyNone": "No handouts are sent to chosen players.",
+        "WebOnlyBadge": "Web only",
+        "Chosen": "{count} chosen"
+      },
+      "Notify": {
+        "Shown": "Shown to players: {name}",
+        "NoPanel": "The Handouts panel needs Foundry 13.",
+        "BlankFailed": "Campaign Atlas: {count} handout image file(s) no longer shown to players could not be cleared and will be tried again on the next sync. Delete them from your Foundry data folder to be sure: {paths}"
+      }
+    },
     "HiddenMission": {
       "Dialog": {
         "Title": "Hidden mission",
@@ -1040,7 +1070,8 @@
       "Reveal": "Reveal Atlas to Players",
       "Sync": "Sync Galaxy from Manager",
       "SyncContent": "Sync from Campaign Manager",
-      "Outcome": "Record mission outcome"
+      "Outcome": "Record mission outcome",
+      "Handouts": "Handouts & Compendium"
     },
     "SceneTool": {
       "BackToGalaxy": "Back to Galaxy Atlas",

@@ -458,7 +458,18 @@
     },
     "MissionLinks": {
       "Notify": {
-        "JournalGone": "That mission journal is no longer in this world."
+        "JournalGone": "That mission journal is no longer in this world.",
+        "MadeOnReveal": "A hidden mission’s journal is made when the mission is revealed to players."
+      }
+    },
+    "HiddenMission": {
+      "Dialog": {
+        "Title": "Hidden mission",
+        "MadeOnReveal": "This mission is hidden from players. Its journal is made when you reveal it, in the Campaign Manager or with a reveal cue.",
+        "Close": "Close"
+      },
+      "Notify": {
+        "MadeOnReveal": "{title} is hidden from players: its journal is made when you reveal it."
       }
     },
     "Nav": {

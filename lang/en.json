@@ -492,6 +492,9 @@
         "BlankFailed": "Campaign Atlas: {count} handout image file(s) no longer shown to players could not be cleared and will be tried again on the next sync. Delete them from your Foundry data folder to be sure: {paths}"
       }
     },
+    "MissionHandouts": {
+      "PageName": "Handouts"
+    },
     "HiddenMission": {
       "Dialog": {
         "Title": "Hidden mission",

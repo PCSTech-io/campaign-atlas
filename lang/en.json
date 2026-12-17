@@ -23,7 +23,7 @@
         "Dialog": "Campaign Atlas: the battle map preview could not open.",
         "GmOnly": "Campaign Atlas: only a GM can build battle maps.",
         "NotFound": "Campaign Atlas: that place is no longer in the atlas — re-import the city map and try again.",
-        "Uncalibrated": "Campaign Atlas: calibrate this deck plan’s grid in the Campaign Manager’s vessel view to stage it as a battle map."
+        "Uncalibrated": "Campaign Atlas: calibrate this deck plan’s grid in the Campaign Atlas web app’s vessel view to stage it as a battle map."
       },
       "Marker": {
         "Crate": "Crate",
@@ -169,15 +169,15 @@
         "Missions": "Missions"
       },
       "Sync": {
-        "GMOnly": "Only the GM can sync from the Campaign Manager.",
-        "Started": "IA-Companion: syncing from the Campaign Manager…",
-        "FetchFailed": "IA-Companion sync failed to reach the Campaign Manager: {error}",
-        "BadFormat": "IA-Companion: unexpected export format from the Campaign Manager.",
-        "Failed": "IA-Companion sync failed: {error}",
-        "Done": "IA-Companion sync complete — journals: {journalsCreated} created, {journalsUpdated} updated; actors: {actorsCreated} created, {actorsUpdated} updated.",
-        "DoneHeroes": "IA-Companion sync complete — journals: {journalsCreated} created, {journalsUpdated} updated; actors: {actorsCreated} created, {actorsUpdated} updated (heroes: {heroesCreated} created, {heroesUpdated} updated).",
-        "ActorErrors": "IA-Companion: {count} actor(s) could not be synced — check the Actor type settings for synced heroes and NPCs against the active system’s actor types.",
-        "Orphans": "IA-Companion: {journals} journal(s) and {actors} actor(s) are no longer in the Campaign Manager and were renamed “[Deleted] …”. Their contents are kept; delete them in Foundry when you’re ready."
+        "GMOnly": "Only the GM can sync from the Campaign Atlas web app.",
+        "Started": "Campaign Atlas: syncing from the Campaign Atlas web app…",
+        "FetchFailed": "Campaign Atlas sync failed to reach the Campaign Atlas web app: {error}",
+        "BadFormat": "Campaign Atlas: unexpected export format from the Campaign Atlas web app.",
+        "Failed": "Campaign Atlas sync failed: {error}",
+        "Done": "Campaign Atlas sync complete — journals: {journalsCreated} created, {journalsUpdated} updated; actors: {actorsCreated} created, {actorsUpdated} updated.",
+        "DoneHeroes": "Campaign Atlas sync complete — journals: {journalsCreated} created, {journalsUpdated} updated; actors: {actorsCreated} created, {actorsUpdated} updated (heroes: {heroesCreated} created, {heroesUpdated} updated).",
+        "ActorErrors": "Campaign Atlas: {count} actor(s) could not be synced — check the Actor type settings for synced heroes and NPCs against the active system’s actor types.",
+        "Orphans": "Campaign Atlas: {journals} journal(s) and {actors} actor(s) are no longer in the Campaign Atlas web app and were renamed “[Deleted] …”. Their contents are kept; delete them in Foundry when you’re ready."
       }
     },
     "Dialog": {
@@ -260,17 +260,17 @@
         "Road": "roads",
         "Wall": "wall sections"
       },
-      "CapRefusalForAdd": "This city map already has {count} {noun} — the Campaign Manager caps them at {cap}. Erase some before adding more.",
+      "CapRefusalForAdd": "This city map already has {count} {noun} — the Campaign Atlas web app caps them at {cap}. Erase some before adding more.",
       "CityGenerate": {
         "Created": "Created {count} zone{s}.",
         "Skipped": "Zones left alone — this map already has {count} district{s}. Delete them to regenerate zones.",
         "PoisAdded": " Added {count} point{s} of interest."
       },
       "DeleteConfirm": {
-        "Generic": "Delete the {noun} {label} from the Campaign Manager?",
+        "Generic": "Delete the {noun} {label} from the Campaign Atlas web app?",
         "ItsCityMap": "its city map",
         "RouteCount": "{count} route{s}",
-        "Settlement": "Delete the settlement {label} from the Campaign Manager?{tail}",
+        "Settlement": "Delete the settlement {label} from the Campaign Atlas web app?{tail}",
         "Tail": " This also deletes {parts}.",
         "ThisNoun": "this {noun}"
       },
@@ -294,8 +294,8 @@
         "OneCityMap": "1 settlement has a city map that will be deleted with it.",
         "Summary": "{regions} region{regionsS}, {settlements} settlement{settlementsS}, {routes} route{routesS} and {rivers} river{riversS} will be replaced."
       },
-      "LayerOverCap": "This building layer has {count} {key} — the Campaign Manager accepts at most {cap}.",
-      "LayerUnreadable": "This city map's building layer is in a shape the atlas does not recognise — edit it in the Campaign Manager, or regenerate the layer here.",
+      "LayerOverCap": "This building layer has {count} {key} — the Campaign Atlas web app accepts at most {cap}.",
+      "LayerUnreadable": "This city map's building layer is in a shape the atlas does not recognise — edit it in the Campaign Atlas web app, or regenerate the layer here.",
       "LineNeedsPoints": "A line needs at least {min} points — click {remaining} more.",
       "PadRadiusRange": "A landing pad radius of {r} is outside the accepted 1…{max} range.",
       "RiverPathLimited": "A river path is limited to {max} points (this one has {count}).",
@@ -304,7 +304,7 @@
       "RouteNeedsTwoSettlements": "A route needs two different settlements.",
       "ShapeNeedsPoints": "A shape needs at least {min} points — click {remaining} more.",
       "WallPointLimit": "A wall with {count} points exceeds the {max}-point limit.",
-      "DetailOverCap": "This town has {count} painted items — the Campaign Manager accepts at most {cap}."
+      "DetailOverCap": "This town has {count} painted items — the Campaign Atlas web app accepts at most {cap}."
     },
     "Editor": {
       "Recentre": "Recentre"
@@ -359,7 +359,7 @@
         "SystemCountRange": "System count must be a whole number between 1 and 200.",
         "WidthHeightPositive": "Width and height must be greater than zero."
       },
-      "WorldOnlyNote": "Systems made here live only in this Foundry world. For a galaxy the Campaign Manager keeps, and your players can see on the web, use Generate galaxy on the Manager's star map, then import it."
+      "WorldOnlyNote": "Systems made here live only in this Foundry world. For a galaxy the Campaign Atlas web app keeps, and your players can see on the web, use Generate galaxy on the web app's star map, then import it."
     },
     "Import": {
       "CouldNotReadFile": "Could not read file: {message}",
@@ -382,22 +382,22 @@
       },
       "Option": {
         "GridAndCompass": "Grid & compass",
-        "PruneManagerDeleted": "Prune entities deleted in the manager",
+        "PruneManagerDeleted": "Prune entities deleted in the web app",
         "UpdateDescriptions": "Update descriptions",
         "UpdateNames": "Update names",
         "UpdatePositions": "Update positions",
         "UpdateVisibility": "Update visibility"
       },
       "OrPasteJsonBelow": "…or paste JSON below:",
-      "OverlayTooltip": "Take the manager's grid & compass overlay settings (replaces the atlas GM's own overlay config).",
+      "OverlayTooltip": "Take the web app's grid & compass overlay settings (replaces the atlas GM's own overlay config).",
       "PastePreviewHint": "Paste or upload JSON to see a preview.",
-      "PositionsTooltip": "The Manager's layout wins — with the shared orbit clock a stale layout desyncs the orrery. Untick to keep this atlas's drags for one import.",
-      "PruneTooltip": "When checked, manager-origin entities missing from this export are removed. Origin is decided by the import manifest recorded at each import (an id seen in a previous import is manager-origin); stores that predate the manifest fall back to campaignId classification, which is less reliable. Left unchecked (the default), missing entities are kept and listed in the report — a partial or hand-assembled export is indistinguishable from a manager-side deletion. Note an asymmetry independent of these toggles: body size always updates from the manager (an atlas-side size edit can be overwritten), while the atlas typeKey is never touched by a merge.",
+      "PositionsTooltip": "The web app's layout wins — with the shared orbit clock a stale layout desyncs the orrery. Untick to keep this atlas's drags for one import.",
+      "PruneTooltip": "When checked, web-app-origin entities missing from this export are removed. Origin is decided by the import manifest recorded at each import (an id seen in a previous import is web-app-origin); stores that predate the manifest fall back to campaignId classification, which is less reliable. Left unchecked (the default), missing entities are kept and listed in the report — a partial or hand-assembled export is indistinguishable from a web-app-side deletion. Note an asymmetry independent of these toggles: body size always updates from the web app (an atlas-side size edit can be overwritten), while the atlas typeKey is never touched by a merge.",
       "ReadyToImport": "Ready to import: {systems} system(s), {connections} connection(s), {sectors} sector(s), {markers} marker(s){drawings}.",
       "RebuildCheckboxLabel": "Rebuild scenes & dossiers for updated systems ({updated} updated)",
       "ReplaceGalaxyButton": "Replace Galaxy",
       "ReplaceWarning": "Importing REPLACES the current galaxy entirely. This cannot be undone — export the current galaxy first if you want a backup.",
-      "SurfaceCityMirrorCaption": "This tier is manager-owned — a mirror of the Campaign Manager's surface/city data (PLAN-SURFACE-PARITY.md §1.3), not a merge, so there's no atlas-authored side to keep or prune.",
+      "SurfaceCityMirrorCaption": "This tier is owned by the web app — a mirror of the Campaign Atlas web app's surface/city data (PLAN-SURFACE-PARITY.md §1.3), not a merge, so there's no atlas-authored side to keep or prune.",
       "SurfaceCityMirrorHeading": "Surface & city mirror",
       "Table": {
         "Added": "Added",
@@ -423,8 +423,8 @@
         "Name": "Reveal Atlas to Players"
       },
       "SyncContent": {
-        "Name": "Sync from Campaign Manager",
-        "Hint": "Pull operations, missions, briefings, and NPCs from the Campaign Manager into Foundry as Journal Entries and Actors. Re-running updates existing documents instead of duplicating."
+        "Name": "Sync from the Campaign Atlas Web App",
+        "Hint": "Pull operations, missions, briefings, and NPCs from the Campaign Atlas web app into Foundry as Journal Entries and Actors. Re-running updates existing documents instead of duplicating."
       },
       "TableMode": {
         "Hint": "Maximises the open atlas window and hides its navigation bar, for the screen the table watches. Press again (or Esc) to restore it.",
@@ -433,27 +433,27 @@
     },
     "Marker": {
       "Notify": {
-        "WriteBackUnavailable": "Campaign Atlas: marker changes are not reaching the Campaign Manager ({reason}). They stay in Foundry; edits to Manager markers will be overwritten by the next import, and new markers can be sent later from the Import dialog.",
-        "GoneInManager": "Campaign Atlas: this marker was deleted in the Campaign Manager, so your edit was not saved there. An import with pruning on removes it here too.",
-        "DeleteUnavailable": "Campaign Atlas: this marker belongs to the Campaign Manager, which cannot be reached ({reason}). Nothing was deleted — a marker deleted only in Foundry would come back at the next import."
+        "WriteBackUnavailable": "Campaign Atlas: marker changes are not reaching the Campaign Atlas web app ({reason}). They stay in Foundry; edits to web app markers will be overwritten by the next import, and new markers can be sent later from the Import dialog.",
+        "GoneInManager": "Campaign Atlas: this marker was deleted in the Campaign Atlas web app, so your edit was not saved there. An import with pruning on removes it here too.",
+        "DeleteUnavailable": "Campaign Atlas: this marker belongs to the Campaign Atlas web app, which cannot be reached ({reason}). Nothing was deleted — a marker deleted only in Foundry would come back at the next import."
       },
       "Delete": {
-        "InManager": "It is deleted in the Campaign Manager too.",
+        "InManager": "It is deleted in the Campaign Atlas web app too.",
         "OneMission": "This mission loses its location:",
         "Missions": "These {n} missions lose their location:"
       },
       "Send": {
         "Unnamed": "Unnamed marker",
-        "Confirm": "Send {n} Atlas-only marker(s) to the Campaign Manager? Each becomes a Campaign Manager marker: it appears on the web maps and can be a mission location.",
-        "Title": "Send markers to the Campaign Manager",
-        "NotConfigured": "Campaign Atlas: no Campaign Manager is configured.",
+        "Confirm": "Send {n} Foundry-only marker(s) to the Campaign Atlas web app? Each becomes a web app marker: it appears on the web maps and can be a mission location.",
+        "Title": "Send markers to the Campaign Atlas web app",
+        "NotConfigured": "Campaign Atlas: no Campaign Atlas web app is configured.",
         "Unavailable": "Campaign Atlas: cannot send markers right now ({reason}).",
-        "Nothing": "Campaign Atlas: every marker is already in the Campaign Manager.",
-        "Done": "Campaign Atlas: sent {n} marker(s) to the Campaign Manager.",
+        "Nothing": "Campaign Atlas: every marker is already in the Campaign Atlas web app.",
+        "Done": "Campaign Atlas: sent {n} marker(s) to the Campaign Atlas web app.",
         "Partial": "Campaign Atlas: sent {n} marker(s); these could not be sent and stay Atlas-only: {names}.",
         "Error": "Campaign Atlas: sending markers failed — see the console.",
-        "Note": "Markers made in Foundry stay there until they are sent. Once in the Campaign Manager they show on the web maps and can be mission locations.",
-        "Button": "Send {n} Atlas-only marker(s) to the Campaign Manager…"
+        "Note": "Markers made in Foundry stay there until they are sent. Once in the Campaign Atlas web app they show on the web maps and can be mission locations.",
+        "Button": "Send {n} Foundry-only marker(s) to the Campaign Atlas web app…"
       }
     },
     "MissionLinks": {
@@ -470,7 +470,7 @@
       },
       "Panel": {
         "Title": "Handouts & Compendium",
-        "Lede": "Only what every player can see on the web is in Foundry. Hide, delete or send something to chosen players in the Campaign Manager and it leaves Foundry.",
+        "Lede": "Only what every player can see on the web is in Foundry. Hide, delete or send something to chosen players in the Campaign Atlas web app and it leaves Foundry.",
         "Sync": "Sync now",
         "Show": "Show players",
         "Open": "Open",
@@ -479,9 +479,9 @@
         "NoImages": "No images are shown to every player yet.",
         "NoEntries": "No compendium entries are revealed to every player yet.",
         "WebOnly": "Web only",
-        "WebOnlyReason": "Sent to chosen players. Foundry has no private place for a handout (everything in a world reaches every player), so these stay in the Campaign Manager: show them from there.",
-        "WebOnlyLoading": "Checking the Campaign Manager…",
-        "WebOnlyError": "Could not read them from the Campaign Manager: {message}",
+        "WebOnlyReason": "Sent to chosen players. Foundry has no private place for a handout (everything in a world reaches every player), so these stay in the Campaign Atlas web app: show them from there.",
+        "WebOnlyLoading": "Checking the Campaign Atlas web app…",
+        "WebOnlyError": "Could not read them from the Campaign Atlas web app: {message}",
         "WebOnlyNone": "No handouts are sent to chosen players.",
         "WebOnlyBadge": "Web only",
         "Chosen": "{count} chosen"
@@ -498,7 +498,7 @@
     "HiddenMission": {
       "Dialog": {
         "Title": "Hidden mission",
-        "MadeOnReveal": "This mission is hidden from players. Its journal is made when you reveal it, in the Campaign Manager or with a reveal cue.",
+        "MadeOnReveal": "This mission is hidden from players. Its journal is made when you reveal it, in the Campaign Atlas web app or with a reveal cue.",
         "Close": "Close"
       },
       "Notify": {
@@ -542,21 +542,21 @@
       "BodyArtNoCanvas": "this client cannot rasterise SVG",
       "BodyArtNoDom": "no document to render in",
       "BodyArtNoUpload": "this Foundry host refuses file uploads",
-      "BodyArtUnavailable": "Campaign Atlas: could not render Campaign Manager body art ({reason}) — using the catalog art instead.",
+      "BodyArtUnavailable": "Campaign Atlas: could not render web app body art ({reason}) — using the catalog art instead.",
       "AlreadyConnected": "Those systems are already connected.",
       "AtlasWindowUnavailable": "Campaign Atlas: the atlas window is unavailable.",
       "BodyEditFailed": "the body edit failed — see the console.",
       "CampaignAtlasPrefix": "Campaign Atlas: {message}",
       "CouldNotRebuildPlanetScene": "could not rebuild the planet scene.",
       "CouldNotRebuildSystemScene": "could not rebuild the system scene.",
-      "CredentialsRejectedEdit": "Campaign Atlas: the Campaign Manager rejected your credentials (HTTP {status}) — your edit was not saved. Update the Campaign Manager API key in the Campaign Atlas module settings.",
+      "CredentialsRejectedEdit": "Campaign Atlas: the Campaign Atlas web app rejected your credentials (HTTP {status}) — your edit was not saved. Update the web app API key in the Campaign Atlas for Foundry module settings.",
       "EditNotSaved": "Campaign Atlas: your edit was not saved — {message}",
       "EditingUnavailable": "editing is unavailable",
       "EnterPositiveOrbitRadius": "enter a positive orbit radius.",
       "EnterValidXY": "enter valid X/Y coordinates.",
       "FilePickerUnavailable": "FilePicker is unavailable in this Foundry version.",
       "GeneratingScene": "Generating scene for {name}…",
-      "ManagerNotConnected": "Campaign Manager not connected",
+      "ManagerNotConnected": "Web app not connected",
       "NoBodyToOrbit": "this system has no body to orbit.",
       "NoPlanetSelected": "No planet selected — tip: just double-click a planet or moon on the map to open its scene.",
       "NotChartedYet": "{name} has not been charted yet.",
@@ -566,7 +566,7 @@
       "OnlyGmCanAction": "Only the GM can {action}.",
       "OnlyGmCanAdjustOrbits": "Only the GM can adjust orbits.",
       "OnlyGmCanChangeOrbits": "Only the GM can change orbits.",
-      "OnlyGmCanEditManagerMaps": "Only the GM can edit Campaign Manager maps",
+      "OnlyGmCanEditManagerMaps": "Only the GM can edit web app maps",
       "OnlyGmCanGenerate": "Only the GM can generate Campaign Atlas galaxy content.",
       "OnlyGmCanImport": "Only the GM can import Campaign Atlas galaxy data.",
       "OnlyGmCanManageSites": "Only the GM can manage sites.",
@@ -574,7 +574,7 @@
       "OnlyGmCanReveal": "Only the GM can reveal the atlas to players.",
       "OnlyGmCanShow": "Only the GM can show a view to players.",
       "OnlyGmCanStage": "Only the GM can stage a scene.",
-      "OnlyGmCanSync": "Only the GM can sync from the Campaign Manager.",
+      "OnlyGmCanSync": "Only the GM can sync from the Campaign Atlas web app.",
       "OnlySurfaceCityStaged": "Campaign Atlas: only surface and city maps are staged as scenes.",
       "PlanetSceneRegenerated": "Campaign Atlas: planet scene regenerated.",
       "PoiEditFailed": "the POI edit failed — see the console.",
@@ -655,7 +655,7 @@
         "CouldNotApplyToScene": "could not apply the orbit change to the scene.",
         "MoonOrbitFixedOnPlanetScene": "Moon orbits on planet scenes are fixed — adjust on the system scene.",
         "SetAtDroppedPosition": "{name}: orbit set to {radius}px at the dropped position.",
-        "WriteBackUnavailable": "Campaign Atlas: orbit edits are not reaching the Campaign Manager ({reason}). They will be overwritten by the next import with Update positions on."
+        "WriteBackUnavailable": "Campaign Atlas: orbit edits are not reaching the Campaign Atlas web app ({reason}). They will be overwritten by the next import with Update positions on."
       },
       "PlanetTypeArtFamily": "Planet type (art family)",
       "RadiusLabel": {
@@ -684,46 +684,46 @@
     },
     "Outcome": {
       "HeaderButton": "Record outcome",
-      "GMOnly": "Only the GM can record mission outcomes in the Campaign Manager.",
-      "NoMission": "IA-Companion: no Campaign Manager mission id — sync this journal from the Manager first.",
-      "BadOutcome": "IA-Companion: \"{outcome}\" is not an outcome. Use ACTIVE (started), SUCCESS (won) or FAILURE (lost).",
-      "NoteTooLong": "IA-Companion: the outcome note is limited to {max} characters.",
-      "ReadFailed": "IA-Companion could not read the mission from the Campaign Manager, so nothing was sent: {error}",
-      "SendFailed": "IA-Companion could not reach the Campaign Manager to record the outcome: {error}",
+      "GMOnly": "Only the GM can record mission outcomes in the Campaign Atlas web app.",
+      "NoMission": "Campaign Atlas: no web app mission id — sync this journal from the web app first.",
+      "BadOutcome": "Campaign Atlas: \"{outcome}\" is not an outcome. Use ACTIVE (started), SUCCESS (won) or FAILURE (lost).",
+      "NoteTooLong": "Campaign Atlas: the outcome note is limited to {max} characters.",
+      "ReadFailed": "Campaign Atlas could not read the mission from the Campaign Atlas web app, so nothing was sent: {error}",
+      "SendFailed": "Campaign Atlas could not reach the Campaign Atlas web app to record the outcome: {error}",
       "Recorded": "Recorded: {title} → {status} (was {previous}).",
-      "Already": "{title} is already {status} in the Campaign Manager — nothing changed.",
+      "Already": "{title} is already {status} in the Campaign Atlas web app — nothing changed.",
       "Conflict": {
-        "expected_mismatch": "Not recorded: {title} is {current} in the Campaign Manager, not {expected} as shown here. The Manager wins — reopen the dialog to see the current status.",
-        "terminal": "Not recorded: {title} is {current} in the Campaign Manager, which is final.",
-        "illegal": "Not recorded: the Campaign Manager does not allow {current} → {outcome} for {title}.",
-        "unknown": "Not recorded: the Campaign Manager refused the outcome for {title} (currently {current})."
+        "expected_mismatch": "Not recorded: {title} is {current} in the Campaign Atlas web app, not {expected} as shown here. The web app wins — reopen the dialog to see the current status.",
+        "terminal": "Not recorded: {title} is {current} in the Campaign Atlas web app, which is final.",
+        "illegal": "Not recorded: the Campaign Atlas web app does not allow {current} → {outcome} for {title}.",
+        "unknown": "Not recorded: the Campaign Atlas web app refused the outcome for {title} (currently {current})."
       },
-      "RateLimited": "IA-Companion: the Campaign Manager is rate-limiting outcome writes — wait a minute and try again.",
-      "HttpFailed": "IA-Companion: recording the outcome failed (HTTP {status}): {error}",
-      "Rejected": "Not recorded: the Campaign Manager rejected the outcome for {title}: {message}",
-      "FlagFailed": "The outcome reached the Campaign Manager, but the journal could not be stamped: {error}",
-      "ListFailed": "IA-Companion could not load the campaign's missions from the Campaign Manager: {error}",
-      "NoMissions": "IA-Companion: this campaign has no missions in the Campaign Manager.",
-      "NoDialog": "IA-Companion: no dialog API is available in this Foundry version.",
+      "RateLimited": "Campaign Atlas: the Campaign Atlas web app is rate-limiting outcome writes — wait a minute and try again.",
+      "HttpFailed": "Campaign Atlas: recording the outcome failed (HTTP {status}): {error}",
+      "Rejected": "Not recorded: the Campaign Atlas web app rejected the outcome for {title}: {message}",
+      "FlagFailed": "The outcome reached the Campaign Atlas web app, but the journal could not be stamped: {error}",
+      "ListFailed": "Campaign Atlas could not load the campaign's missions from the Campaign Atlas web app: {error}",
+      "NoMissions": "Campaign Atlas: this campaign has no missions in the Campaign Atlas web app.",
+      "NoDialog": "Campaign Atlas: no dialog API is available in this Foundry version.",
       "Dialog": {
         "Title": "Record outcome — {title}",
-        "Loading": "Manager currently: loading…",
-        "Current": "Manager currently: {status}",
-        "NoStatus": "Manager currently: unknown — nothing can be sent.",
-        "LoadFailed": "Could not read the mission from the Campaign Manager: {error}. Nothing can be sent until it can be read.",
+        "Loading": "Web app currently: loading…",
+        "Current": "Web app currently: {status}",
+        "NoStatus": "Web app currently: unknown — nothing can be sent.",
+        "LoadFailed": "Could not read the mission from the Campaign Atlas web app: {error}. Nothing can be sent until it can be read.",
         "Legend": "What happened at the table?",
         "Active": "Started",
         "Success": "Won",
         "Failure": "Lost",
-        "Note": "Note (optional, kept in the Manager's audit trail)",
+        "Note": "Note (optional, kept in the web app's audit trail)",
         "NotePlaceholder": "e.g. rebels held the terminal until round 6",
-        "Hint": "The mission status changes, plus the hero records above. If the Manager's status changed since this dialog opened, nothing is written. Heat and consequences still come from Resolve in the Manager.",
+        "Hint": "The mission status changes, plus the hero records above. If the web app's status changed since this dialog opened, nothing is written. Heat and consequences still come from Resolve in the web app.",
         "Confirm": "Record",
         "Cancel": "Cancel"
       },
       "Picker": {
         "Title": "Record mission outcome",
-        "Hint": "Pick a mission. Statuses are live from the Campaign Manager.",
+        "Hint": "Pick a mission. Statuses are live from the Campaign Atlas web app.",
         "Next": "Next",
         "BurnedHint": "Burned missions are final and cannot take an outcome."
       },
@@ -747,22 +747,22 @@
         "Add": "Add hero…",
         "AddNone": "No other campaign characters to add",
         "Remove": "Remove — don't send this hero",
-        "MergeHint": "Only the heroes listed are sent. Removing a row keeps that hero's existing record in the Manager; a blank cell keeps the value already there.",
+        "MergeHint": "Only the heroes listed are sent. Removing a row keeps that hero's existing record in the web app; a blank cell keeps the value already there.",
         "Hint": {
           "Wounded": "wounded at mission end",
           "XpTotal": "XP total: {n}"
         },
         "Loading": "Loading heroes…",
         "Empty": "No heroes recorded for this mission yet.",
-        "LoadFailed": "Could not load this mission's heroes from the Campaign Manager ({error}). You can still record the outcome, and add heroes below.",
-        "CharactersFailed": "Could not load the campaign's characters from the Campaign Manager ({error}), so no hero can be added. You can still record the outcome.",
+        "LoadFailed": "Could not load this mission's heroes from the Campaign Atlas web app ({error}). You can still record the outcome, and add heroes below.",
+        "CharactersFailed": "Could not load the campaign's characters from the Campaign Atlas web app ({error}), so no hero can be added. You can still record the outcome.",
         "Invalid": {
           "Count": "{field} must be a whole number from 0 to {max}",
           "Role": "role is limited to {max} characters"
         },
-        "Applied": "{count} hero record(s) updated in the Campaign Manager.",
-        "AlreadyWithHeroes": "{title} is already {status} in the Campaign Manager — status unchanged, {count} hero record(s) updated.",
-        "Memorials": "{count} roster record(s) marked Fallen/MIA — write the memorial in the Manager."
+        "Applied": "{count} hero record(s) updated in the Campaign Atlas web app.",
+        "AlreadyWithHeroes": "{title} is already {status} in the Campaign Atlas web app — status unchanged, {count} hero record(s) updated.",
+        "Memorials": "{count} roster record(s) marked Fallen/MIA — write the memorial in the web app."
       }
     },
     "Panel": {
@@ -946,10 +946,10 @@
       "MarkerLabel": "Party",
       "Notify": {
         "Conflict": "The party was not moved: it moved somewhere else in the meantime.",
-        "Failed": "The party was not moved: the Campaign Manager could not be reached.",
-        "NoRoute": "The party was not moved: this Campaign Manager does not support party travel yet. Update the Manager.",
-        "UnknownSystem": "The party was not moved: the Campaign Manager has no record of this system.",
-        "UnknownMarker": "The party was not moved: the Campaign Manager has no record of this marker. Sync it first.",
+        "Failed": "The party was not moved: the Campaign Atlas web app could not be reached.",
+        "NoRoute": "The party was not moved: this Campaign Atlas web app does not support party travel yet. Update the web app.",
+        "UnknownSystem": "The party was not moved: the Campaign Atlas web app has no record of this system.",
+        "UnknownMarker": "The party was not moved: the Campaign Atlas web app has no record of this marker. Sync it first.",
         "NotAVessel": "The party can dock only with a vessel marker it is at.",
         "ArrivalContacts": "{count} sensor contact(s) picked up on arrival."
       },
@@ -1012,13 +1012,13 @@
         "NotInOrbit": "{name} is not in orbit.",
         "NowOrbits": "{name} now orbits {anchor} at {radius}px.",
         "SetAtDroppedPosition": "{name}: orbit set to {radius}px at the dropped position.",
-        "WriteBackUnavailable": "Campaign Atlas: ship and station changes are not reaching the Campaign Manager ({reason}). They stay in Foundry; edits to Manager ships will be overwritten by the next import.",
-        "GoneInManager": "Campaign Atlas: this ship was deleted in the Campaign Manager, so your edit was not saved there. An import with pruning on removes it here too.",
-        "DeleteUnavailable": "Campaign Atlas: this ship belongs to the Campaign Manager, which cannot be reached ({reason}). Nothing was deleted — a ship deleted only in Foundry would come back at the next import.",
-        "MoveUnavailable": "Campaign Atlas: the Campaign Manager cannot be reached ({reason}), so nothing was moved.",
+        "WriteBackUnavailable": "Campaign Atlas: ship and station changes are not reaching the Campaign Atlas web app ({reason}). They stay in Foundry; edits to web app ships will be overwritten by the next import.",
+        "GoneInManager": "Campaign Atlas: this ship was deleted in the Campaign Atlas web app, so your edit was not saved there. An import with pruning on removes it here too.",
+        "DeleteUnavailable": "Campaign Atlas: this ship belongs to the Campaign Atlas web app, which cannot be reached ({reason}). Nothing was deleted — a ship deleted only in Foundry would come back at the next import.",
+        "MoveUnavailable": "Campaign Atlas: the Campaign Atlas web app cannot be reached ({reason}), so nothing was moved.",
         "MovesWithParty": "Campaign Atlas: that is the party's ship — it moves with the party. Move the party instead.",
-        "MovedElsewhere": "Campaign Atlas: this ship has already moved in the Campaign Manager. Import to catch up, then try again.",
-        "MoveGone": "Campaign Atlas: this ship or that system is gone from the Campaign Manager. Nothing was moved.",
+        "MovedElsewhere": "Campaign Atlas: this ship has already moved in the Campaign Atlas web app. Import to catch up, then try again.",
+        "MoveGone": "Campaign Atlas: this ship or that system is gone from the Campaign Atlas web app. Nothing was moved.",
         "Moved": "moved {name} to {system}.",
         "MovedByManager": "{name} moved to {system}."
       },
@@ -1034,27 +1034,27 @@
       "SpeedMultiplierRange": "Speed multiplier (0.1–10×)",
       "VisibleClickToHide": "Visible to players — click to hide",
       "XY": "X / Y",
-      "RemoveInManager": "It is deleted in the Campaign Manager too.",
+      "RemoveInManager": "It is deleted in the Campaign Atlas web app too.",
       "Send": {
         "Unnamed": "Unnamed",
-        "Confirm": "Send {n} Atlas-only ship(s) and station(s) to the Campaign Manager? Each becomes a Campaign Manager ship: it shows on the web maps, and its system scene is rebuilt.",
-        "SkipSystem": "These stay in Foundry — their system is not in the Campaign Manager:",
-        "SkipBody": "These stay in Foundry — they orbit a body the Campaign Manager does not have:",
-        "Title": "Send ships and stations to the Campaign Manager",
+        "Confirm": "Send {n} Foundry-only ship(s) and station(s) to the Campaign Atlas web app? Each becomes a web app ship: it shows on the web maps, and its system scene is rebuilt.",
+        "SkipSystem": "These stay in Foundry — their system is not in the Campaign Atlas web app:",
+        "SkipBody": "These stay in Foundry — they orbit a body the Campaign Atlas web app does not have:",
+        "Title": "Send ships and stations to the Campaign Atlas web app",
         "Unavailable": "Campaign Atlas: cannot send ships and stations right now ({reason}).",
-        "Nothing": "Campaign Atlas: every ship and station is already in the Campaign Manager.",
-        "NothingSendable": "Campaign Atlas: nothing can be sent — {n} ship(s) or station(s) are in systems or orbits the Campaign Manager does not have.",
-        "Done": "Campaign Atlas: sent {n} ship(s) and station(s) to the Campaign Manager; rebuilt {scenes} system scene(s).",
+        "Nothing": "Campaign Atlas: every ship and station is already in the Campaign Atlas web app.",
+        "NothingSendable": "Campaign Atlas: nothing can be sent — {n} ship(s) or station(s) are in systems or orbits the Campaign Atlas web app does not have.",
+        "Done": "Campaign Atlas: sent {n} ship(s) and station(s) to the Campaign Atlas web app; rebuilt {scenes} system scene(s).",
         "Partial": "Campaign Atlas: sent {n} ship(s) and station(s); these could not be sent and stay Atlas-only: {names}.",
         "RebuildFailed": "Campaign Atlas: rebuild these system scenes (Regenerate) — their ship tiles still carry the old ids: {names}.",
         "Error": "Campaign Atlas: sending ships and stations failed — see the console.",
-        "Note": "Ships and stations made in Foundry before 0.3.16 stay there until they are sent. Once in the Campaign Manager they show on the web maps; their system scenes are rebuilt.",
-        "Button": "Send {n} Atlas-only ship(s) and station(s) to the Campaign Manager…"
+        "Note": "Ships and stations made in Foundry before 0.3.16 stay there until they are sent. Once in the Campaign Atlas web app they show on the web maps; their system scenes are rebuilt.",
+        "Button": "Send {n} Foundry-only ship(s) and station(s) to the Campaign Atlas web app…"
       },
       "Move": {
         "Pick": "— Pick a system —",
         "Button": "Move",
-        "Confirm": "Move {name} to {system}? It moves in the Campaign Manager too, leaves this scene and arrives at the centre of {system}.",
+        "Confirm": "Move {name} to {system}? It moves in the Campaign Atlas web app too, leaves this scene and arrives at the centre of {system}.",
         "Title": "Move to another system",
         "Label": "Move to system"
       },
@@ -1068,11 +1068,11 @@
     },
     "SceneControl": {
       "Generate": "Generate Galaxy Content",
-      "Import": "Import Campaign Manager Galaxy",
+      "Import": "Import Galaxy from the Web App",
       "Open": "Open Campaign Atlas",
       "Reveal": "Reveal Atlas to Players",
-      "Sync": "Sync Galaxy from Manager",
-      "SyncContent": "Sync from Campaign Manager",
+      "Sync": "Sync Galaxy from the Web App",
+      "SyncContent": "Sync from the Campaign Atlas Web App",
       "Outcome": "Record mission outcome",
       "Handouts": "Handouts & Compendium"
     },
@@ -1125,27 +1125,27 @@
         "Name": "Galaxy map names"
       },
       "HeroActorType": {
-        "Hint": "The Actor type content sync creates the Campaign Manager’s characters (heroes) as. Detected from the active game system the first time a hero is synced; change it here if the guess is wrong. Only affects Actors created after the change — an existing Actor keeps its type.",
+        "Hint": "The Actor type content sync creates the Campaign Atlas web app’s characters (heroes) as. Detected from the active game system the first time a hero is synced; change it here if the guess is wrong. Only affects Actors created after the change — an existing Actor keeps its type.",
         "Name": "Actor type for synced heroes"
       },
       "ManagerCampaignId": {
-        "Hint": "The id of the manager campaign this world mirrors. Used for both the socket room and the import fetch.",
-        "Name": "Campaign Manager campaign id"
+        "Hint": "The id of the web app campaign this world mirrors. Used for both the socket room and the import fetch.",
+        "Name": "Web app campaign id"
       },
       "ManagerEnabled": {
-        "Hint": "Watch the Campaign Manager for galaxy map changes and light a badge when it has updates. Nothing is ever imported automatically — you still review and commit the merge. (Missions, journals and actors sync separately via IA-Companion.)",
-        "Name": "Sync Galaxy from Manager"
+        "Hint": "Watch the Campaign Atlas web app for galaxy map changes and light a badge when it has updates. Nothing is ever imported automatically — you still review and commit the merge. (Missions, journals and actors sync separately: see Sync from the Campaign Atlas Web App.)",
+        "Name": "Sync Galaxy from the Web App"
       },
       "ManagerToken": {
-        "Hint": "Paste a cmk_… API key minted in the Campaign Manager Dashboard (expand the campaign card, then Foundry API Keys → New key). It carries full GM rights on that campaign — treat it like your GM password — though it cannot manage other API keys. Stored on this client only — never synced to player clients. It does not expire unless you set an expiry, and revoking it in the manager cuts this bridge immediately, even on an already-open connection. A legacy GM login token still works here too, but expires daily. If the sync chip reports repeated disconnects, the key has probably been revoked.",
-        "Name": "Campaign Manager API key"
+        "Hint": "Paste a cmk_… API key minted in the Campaign Atlas web app’s Dashboard (expand the campaign card, then Foundry API Keys → New key). It carries full GM rights on that campaign — treat it like your GM password — though it cannot manage other API keys. Stored on this client only — never synced to player clients. It does not expire unless you set an expiry, and revoking it in the web app cuts this bridge immediately, even on an already-open connection. A legacy GM login token still works here too, but expires daily. If the sync chip reports repeated disconnects, the key has probably been revoked.",
+        "Name": "Web app API key"
       },
       "ManagerUrl": {
-        "Hint": "Base URL of the Campaign Manager web app, e.g. https://manager.example.com. No trailing slash. Leave blank to disable the sync bridge.",
-        "Name": "Campaign Manager URL"
+        "Hint": "Base URL of the Campaign Atlas web app, e.g. https://campaign.example.com. No trailing slash. Leave blank to disable the sync bridge.",
+        "Name": "Web app URL"
       },
       "NpcActorType": {
-        "Hint": "The Actor type content sync creates the Campaign Manager’s NPCs as. Detected from the active game system the first time an NPC is synced; change it here if the guess is wrong. Only affects Actors created after the change — an existing Actor keeps its type.",
+        "Hint": "The Actor type content sync creates the Campaign Atlas web app’s NPCs as. Detected from the active game system the first time an NPC is synced; change it here if the guess is wrong. Only affects Actors created after the change — an existing Actor keeps its type.",
         "Name": "Actor type for synced NPCs"
       },
       "PerfReadout": {
@@ -1169,7 +1169,7 @@
         "Name": "Site art base path"
       },
       "ViewTilt": {
-        "Hint": "0 = straight-down, 63 = angled orrery view matching the Campaign Manager. Animation applies this live; regenerate a system scene to redraw its orbit paths at the new tilt.",
+        "Hint": "0 = straight-down, 63 = angled orrery view matching the Campaign Atlas web app. Animation applies this live; regenerate a system scene to redraw its orbit paths at the new tilt.",
         "Name": "System view tilt (degrees)"
       },
       "WindowAnimation": {
@@ -1208,7 +1208,7 @@
         "OpenPlanetScene": "Open a planet scene to manage its sites.",
         "WorldGoneFromStore": "This scene projects a world that is no longer in the galaxy store."
       },
-      "KindFollowsManagerTooltip": "Kind follows the Campaign Manager settlement type and cannot be edited here.",
+      "KindFollowsManagerTooltip": "Kind follows the Campaign Atlas web app settlement type and cannot be edited here.",
       "Notes": "Notes",
       "Notify": {
         "MovedTo": "{name} moved to ({x}, {y})."
@@ -1216,8 +1216,8 @@
       "RemoveConfirmMessage": "Remove {name}?",
       "RemoveConfirmWindowTitle": "Remove Site",
       "SyncedBadge": "synced",
-      "SyncedBadgeTooltip": "Synced from a Campaign Manager settlement. Kind and name follow the Manager; position and notes are edited here.",
-      "SyncedNameTooltip": "Rename this settlement in the Campaign Manager, not here."
+      "SyncedBadgeTooltip": "Synced from a web app settlement. Kind and name follow the web app; position and notes are edited here.",
+      "SyncedNameTooltip": "Rename this settlement in the Campaign Atlas web app, not here."
     },
     "Stage": {
       "Announce": {
@@ -1248,23 +1248,23 @@
     },
     "Sync": {
       "Notify": {
-        "CredentialsRejected": "the Campaign Manager rejected your credentials (HTTP {status}). Update the Campaign Manager API key in the Campaign Atlas module settings.",
-        "Fetching": "fetching the latest from the Campaign Manager…",
-        "SyncFailed": "sync from the Campaign Manager failed — {message}"
+        "CredentialsRejected": "the Campaign Atlas web app rejected your credentials (HTTP {status}). Update the web app API key in the Campaign Atlas for Foundry module settings.",
+        "Fetching": "fetching the latest from the Campaign Atlas web app…",
+        "SyncFailed": "sync from the Campaign Atlas web app failed — {message}"
       }
     },
     "SyncChip": {
-      "HasUpdates": "Manager has updates",
-      "Limited": "Manager sync limited",
-      "MayHaveUpdates": "Manager may have updates",
-      "Offline": "Manager offline",
-      "Title": "Fetch the latest from the Campaign Manager and review the merge."
+      "HasUpdates": "Web app has updates",
+      "Limited": "Web app sync limited",
+      "MayHaveUpdates": "Web app may have updates",
+      "Offline": "Web app offline",
+      "Title": "Fetch the latest from the Campaign Atlas web app and review the merge."
     },
     "Tier": {
       "City": {
-        "EditBanner": "Drag points of interest and district labels · draw districts and roads · erase and stamp buildings · place points of interest · edit shapes and fields in the panel — every change goes to the Campaign Manager.",
+        "EditBanner": "Drag points of interest and district labels · draw districts and roads · erase and stamp buildings · place points of interest · edit shapes and fields in the panel — every change goes to the Campaign Atlas web app.",
         "LayerUnreadable": "This map’s building layer is in a shape the atlas does not recognise — the eraser, stamp and road tools are unavailable for it.",
-        "ReadOnlyViewOfSettlement": "{reason} — read-only view of {name}'s Campaign Manager city map.",
+        "ReadOnlyViewOfSettlement": "{reason} — read-only view of {name}'s web app city map.",
         "DetailFull": "This town has the most painted items it can hold (2,500). Remove some first.",
         "AddDetail": "Add detail",
         "AddDetailPrompt": "Add…",
@@ -1329,7 +1329,7 @@
         "UndoPoint": "Undo point"
       },
       "EditingUnavailable": "Editing is unavailable",
-      "EditsWriteBackNote": "Edits write straight back to the Campaign Manager, which stays the source of truth.",
+      "EditsWriteBackNote": "Edits write straight back to the Campaign Atlas web app, which stays the source of truth.",
       "Faction": {
         "FromRegionNamed": "(from region) {name}",
         "FromRegionNone": "(from region) none",
@@ -1416,8 +1416,8 @@
         },
         "CreateSurfaceMap": {
           "Label": "Create surface map",
-          "Meta": "Creates the map in the Campaign Manager, then generate terrain from the surface view.",
-          "Title": "Create a Campaign Manager surface map for {name}"
+          "Meta": "Creates the map in the Campaign Atlas web app, then generate terrain from the surface view.",
+          "Title": "Create a web app surface map for {name}"
         },
         "Fact": {
           "Missions": "Missions",
@@ -1427,9 +1427,9 @@
           "Size": "Size",
           "SurfaceRevision": "Surface revision"
         },
-        "FooterNote": "Regions, rivers and city maps render — and, for a GM with the bridge connected, edit — in the surface and city tiers. Every change writes back to the Campaign Manager, which stays the source of truth.",
+        "FooterNote": "Regions, rivers and city maps render — and, for a GM with the bridge connected, edit — in the surface and city tiers. Every change writes back to the Campaign Atlas web app, which stays the source of truth.",
         "HiddenFromPlayers": "Hidden from players",
-        "NoSurfaceMap": "No Campaign Manager surface map for this body — the globe above is a procedural likeness, and the body keeps its local site pins.",
+        "NoSurfaceMap": "No web app surface map for this body — the globe above is a procedural likeness, and the body keeps its local site pins.",
         "OpenMoon": "Open {name}",
         "OpenScene": "Open scene",
         "OpenSceneTitle": "Open the staged Foundry scene for play",
@@ -1458,7 +1458,7 @@
           "Label": "Globe or polar chart",
           "Polar": "Polar chart — both hemispheres, pole-on",
           "PolarOlder": "Polar chart — not available for this world’s terrain",
-          "PolarOlderGm": "Polar chart — regenerate this world in the Campaign Manager to draw it (its terrain predates sphere terrain)"
+          "PolarOlderGm": "Polar chart — regenerate this world in the Campaign Atlas web app to draw it (its terrain predates sphere terrain)"
         },
         "ViewSurfaceMap": "View surface map",
         "VisibleToPlayers": "Visible to players"
@@ -1504,7 +1504,7 @@
         "UnknownFaction": "Unknown faction"
       },
       "ReadOnlyMapSuffix": "{reason} — this map is read-only.",
-      "ReadOnlyViewOfManagerMap": "{reason} — read-only view of the Campaign Manager's map.",
+      "ReadOnlyViewOfManagerMap": "{reason} — read-only view of the Campaign Atlas web app's map.",
       "RoadTier": {
         "Arterial": "Arterial",
         "Major": "Major road",
@@ -1517,12 +1517,12 @@
         "DiscardTitle": "Discard the changes (Esc)",
         "Done": "Done",
         "Editing": "Editing this {noun}’s shape — {points} points. Drag a handle to move it, click a midpoint to add one, Alt-click to delete one.",
-        "SaveTitle": "Save the shape to the Campaign Manager"
+        "SaveTitle": "Save the shape to the Campaign Atlas web app"
       },
       "ShowAsGlobe": "Show {name} as a globe",
       "ShowNames": "Show names",
       "Surface": {
-        "EditBanner": "Drag settlements and region labels · draw regions, rivers and routes · place settlements · edit shapes and fields in the panel — every change goes to the Campaign Manager."
+        "EditBanner": "Drag settlements and region labels · draw regions, rivers and routes · place settlements · edit shapes and fields in the panel — every change goes to the Campaign Atlas web app."
       },
       "SurfaceGenerate": {
         "HeldBy": "New settlements held by",
@@ -1574,19 +1574,19 @@
         "Registry": "Registry",
         "SpecGm": "GM",
         "SpecHidden": "hidden",
-        "SpecEditedNote": "Sheet edited in the Campaign Manager. Hidden rows are not shown to players.",
+        "SpecEditedNote": "Sheet edited in the Campaign Atlas web app. Hidden rows are not shown to players.",
         "StageTitle": "Build a Foundry battle map of this deck",
         "Stage": "Stage as battle map",
         "StaleBattle": "The battle map \"{name}\" shows an older layout of this vessel. Stage it again to regenerate it; tokens and your own edits are kept.",
         "Custom": "A custom deck plan.",
-        "CustomGm": "A custom deck plan. Its images, room pins and grid are set in the Campaign Manager.",
+        "CustomGm": "A custom deck plan. Its images, room pins and grid are set in the Campaign Atlas web app.",
         "CustomCutawayTitle": "Fade the exterior off the deck plan",
         "Grid": "Grid",
         "GridTitle": "Show the calibrated grid",
         "CustomMissing": "The deck plan has not been brought into this world yet. Ask the GM to open this vessel.",
-        "CustomFailedGm": "The deck plan image could not be loaded or copied from the Campaign Manager. Check the Manager connection, then reopen the vessel.",
+        "CustomFailedGm": "The deck plan image could not be loaded or copied from the Campaign Atlas web app. Check the web app connection, then reopen the vessel.",
         "StageCustomTitle": "Build a Foundry battle map of this plan on its calibrated grid",
-        "StageUncalibrated": "To stage this plan as a battle map, calibrate its grid in the Campaign Manager’s vessel view.",
+        "StageUncalibrated": "To stage this plan as a battle map, calibrate its grid in the Campaign Atlas web app’s vessel view.",
         "DockedAria": "{cls}, with {name} docked alongside",
         "DockedAlongside": "{name} docked alongside",
         "PartyDockedShip": "The party is docked here ({name}).",
@@ -1601,8 +1601,8 @@
         "SizeSmaller": "Smaller",
         "SizeLarger": "Larger",
         "EditedDeck": "Edited deck (from {source}), rev {rev}",
-        "DeckLockedTitle": "Deck edited in the Manager",
-        "DeckLocked": "Deck edited in the Manager. Its class, look and layout are set there; Revert to generated deck in the Manager’s deck editor brings these back.",
+        "DeckLockedTitle": "Deck edited in the web app",
+        "DeckLocked": "Deck edited in the web app. Its class, look and layout are set there; Revert to generated deck in the web app’s deck editor brings these back.",
         "DeckError": "The edited deck could not be read ({reason}). This is the vessel it was made from."
       }
     },
@@ -1693,7 +1693,7 @@
       "Atlas": "Campaign Atlas",
       "BattleMap": "Battle map",
       "GeneratorDialog": "Generate Galaxy Content",
-      "ImportDialog": "Import Campaign Manager Galaxy",
+      "ImportDialog": "Import Galaxy from the Web App",
       "OrbitTool": "Orbit Tool",
       "PoiPlacer": "POI Placer",
       "SiteManager": "Site Manager",
@@ -1760,12 +1760,12 @@
       "Auto": "Auto",
       "AutoValue": "Auto — {value}",
       "LocalNote": "An Atlas-only body: its conditions are saved in the Atlas only.",
-      "OfflineNote": "This body’s conditions live in the Campaign Manager. They can be edited again when it is connected.",
+      "OfflineNote": "This body’s conditions live in the Campaign Atlas web app. They can be edited again when it is connected.",
       "PinnedTitle": "Pinned by the GM",
       "Notify": {
-        "ArtTypeUnavailable": "Campaign Atlas: art type changes are not reaching the Campaign Manager ({reason}). The next import will bring back the Manager’s art type.",
-        "PushDone": "sent the conditions and art types of {count} bodies to the Campaign Manager. From now on its values win.",
-        "PushPartial": "{failed} of {total} bodies’ conditions did not reach the Campaign Manager; they will be sent on the next connect.",
+        "ArtTypeUnavailable": "Campaign Atlas: art type changes are not reaching the Campaign Atlas web app ({reason}). The next import will bring back the web app’s art type.",
+        "PushDone": "sent the conditions and art types of {count} bodies to the Campaign Atlas web app. From now on its values win.",
+        "PushPartial": "{failed} of {total} bodies’ conditions did not reach the Campaign Atlas web app; they will be sent on the next connect.",
         "Unavailable": "conditions on this body cannot be edited right now ({reason})."
       }
     }

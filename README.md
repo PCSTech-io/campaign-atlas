@@ -1,6 +1,6 @@
-# Campaign Atlas
+# Campaign Atlas for Foundry
 
-A Foundry VTT (v13) module: an interactive galaxy map window with GM editing and player reveal, generated star-system, planet and battle scenes, and content sync with a self-hosted Campaign Manager.
+The Foundry VTT (v13) half of Campaign Atlas: an interactive galaxy map window with GM editing and player reveal, generated star-system, planet and battle scenes, and content sync with a self-hosted Campaign Atlas web app.
 
 This repository holds only the built module. Foundry installs and updates it from the Releases here.
 
@@ -13,7 +13,7 @@ This repository holds only the built module. Foundry installs and updates it fro
    https://github.com/PCSTech-io/campaign-atlas/releases/latest/download/module.json
    ```
 
-3. Enable **Campaign Atlas** in your world.
+3. Enable **Campaign Atlas for Foundry** in your world.
 
 To update, use **Update** on the Add-on Modules page.
 

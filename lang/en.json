@@ -955,7 +955,7 @@
       },
       "SetHere": {
         "Label": "Party is here",
-        "Title": "Move the party marker here on every map, along the lane if there is one"
+        "Title": "Move the party marker here on every map, along the lanes if there is a route"
       },
       "TakeOff": {
         "Label": "Take party off the map",
@@ -1171,6 +1171,14 @@
       "ViewTilt": {
         "Hint": "0 = straight-down, 63 = angled orrery view matching the Campaign Atlas web app. Animation applies this live; regenerate a system scene to redraw its orbit paths at the new tilt.",
         "Name": "System view tilt (degrees)"
+      },
+      "PartyRouteLine": {
+        "Hint": "When you move the party, draw its route as a line while it travels, fading after it lands — on every screen, in Foundry and on the web. Goes out with each move.",
+        "Name": "Party travel: route line"
+      },
+      "PartyTrail": {
+        "Hint": "When you move the party, leave a short trail behind the marker — on every screen, in Foundry and on the web. Goes out with each move.",
+        "Name": "Party travel: trail"
       },
       "WindowAnimation": {
         "Hint": "Move planets, moons and stations in the atlas window’s system view. Per-player: turning it off holds this window still while the rest of the world keeps moving, so turning it back on catches the bodies up. To stop the orbits everywhere, for every client, use the world-level “Pause orbital animation” setting instead.",
@@ -1658,13 +1666,14 @@
         "NoGm": "No GM is connected to answer a travel request.",
         "Pending": "Your travel request is waiting for the GM.",
         "PendingLabel": "Travel requested",
-        "Title": "Ask the GM to move the party here along the lane",
+        "Title": "Ask the GM to move the party here along the lanes",
         "TitleStraight": "Ask the GM to move the party here, flying straight there"
       },
       "Dialog": {
         "Approve": "Approve",
         "Deny": "Deny",
         "Question": "{player} asks to travel from {from} to {to}.",
+        "Route": "Route: {route}",
         "Title": "Travel request",
         "TravelTime": "Travel time: {time}"
       },

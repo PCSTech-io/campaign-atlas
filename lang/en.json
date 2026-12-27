@@ -150,6 +150,42 @@
           "difficultShare": "not too much rough ground",
           "obstructionShare": "not too cluttered"
         }
+      },
+      "Hub": {
+        "RegenerateNote": "This map is already a scene. Regenerating replaces its picture, walls and markers; tokens, lights, and walls or drawings you added yourself are kept, and move with the deck if you moved the frame.",
+        "CreateNote": "Builds what is inside the frame as a Foundry scene: the painted deck, walls and doors, GM-only deployment, crate and mission-object markers, and where the heroes come in.",
+        "SectionTitle": "Which section to frame",
+        "Custom": "Your own size",
+        "Turn": "Turn frame",
+        "TurnTitle": "Swap its width and height; a section is 34 spaces deep, so an upright frame stops there",
+        "RerollTitle": "Move the Imperial deployment and the crates; the deck is the section’s own",
+        "Gone": "That station is no longer in the atlas.",
+        "Failed": "The station could not be laid out ({reason}).",
+        "FrameAria": "The frame: {w} by {h} spaces, {x} from the left and {y} from the top. Arrow keys move it, Shift and an arrow resizes it.",
+        "Hint": "Drag the frame to move it; pull an edge to resize it. Click a green way in for the heroes, or a room for the mission site.",
+        "EntryLine": "Heroes come in: {way}",
+        "NoEntry": "There is no way in to this frame.",
+        "EntryAuto": "Nearest the main entrance",
+        "SiteLine": "Mission site: {site}",
+        "SiteAutoLine": "Mission site: {site} (picked for you)",
+        "SiteAuto": "Pick for me",
+        "NoFrame": "No frame in this section would do: pick another site.",
+        "Nearest": "Use the nearest frame that works",
+        "OutOfPlay": "The dark parts are cut off from their doors, so they are out of play.",
+        "Moved": "You moved the frame: Regenerate moves your own tokens, walls and lights with the deck.",
+        "Stale": "This section has a different layout from when the scene was built.",
+        "SiteOutside": "The mission site is outside the frame.",
+        "NoRoom": "There is no room in this frame the heroes can get to.",
+        "NoRoute": "A large (2 × 2) figure can’t get from there to {site}.",
+        "Way": {
+          "Edge": "the edge of the map",
+          "Exit": "the exit to {name}",
+          "Hatch": "the hatch at {name}",
+          "Field": "the landing field, {name}"
+        },
+        "OneWall": "one of your walls",
+        "Walls": "{n} of your walls",
+        "Outside": "Campaign Atlas: now outside the frame: {what}. Nothing was deleted: move the frame back and regenerate to bring it back."
       }
     },
     "Body": {
@@ -1576,7 +1612,6 @@
         "Name": "Name",
         "NoDeck": "There is no plan of this section.",
         "NoDeckGm": "This section has no deck plan yet: a name and a place on the map.",
-        "NoStage": "A trade hub can’t be staged as a battle map yet.",
         "NoneSeen": "You haven’t seen any of its sections yet.",
         "Notes": "Notes (GM only)",
         "PlayersDont": "Hidden from players",
@@ -1595,7 +1630,14 @@
         "Spaces": "{w} × {h} spaces",
         "StationMap": "Station map",
         "StationMapTitle": "See every section and how they join",
-        "WaysOut": "Ways out"
+        "WaysOut": "Ways out",
+        "StageTitle": "Put a frame on part of this section and build it as a Foundry scene",
+        "StageAnother": "Stage another part as a battle map",
+        "Stage": "Stage part of it as a battle map",
+        "OpenMapTitle": "Open this battle map’s frame, to move it or regenerate it",
+        "MapStale": "out of date",
+        "MapStaleNote": "Out of date: this section looks different now. Open the map and regenerate it; tokens and your own edits are kept.",
+        "StageHint": "To stage a battle map, open a section and frame part of it."
       },
       "Vessel": {
         "Open": "Open vessel →",

@@ -148,7 +148,10 @@
           "deployDistance": "deployment zones far enough apart",
           "deploySpread": "deployment points spread out",
           "difficultShare": "not too much rough ground",
-          "obstructionShare": "not too cluttered"
+          "obstructionShare": "not too cluttered",
+          "ways": "no way closed off by a prop",
+          "detour": "no long way round a prop",
+          "bigRoute": "room for a 2 × 2 figure to get into the objective"
         }
       },
       "Hub": {
